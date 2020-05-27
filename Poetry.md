@@ -55,7 +55,7 @@ The more important with this file is information for PyPi packaging. For more in
 
 ## Publish on PyPi
 
-Here comes the magic ;-) Once your ready to publish a new version with a `pyproject.toml` ready, just type : 
+Here comes the magic ;-) Once your ready to publish on PyPi a new version with a `pyproject.toml` ready, just type : 
 
 ```bash
 poetry build
