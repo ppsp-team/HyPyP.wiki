@@ -62,6 +62,10 @@ poetry build
 poetry publish
 ```
 
+## Update docs requirements
+
+To update the doc on readthedocs, you must run with bash the script `update_docs_requirements.sh`.
+
 ## Full documentation
 
 If you want to dive more on poetry usage, check the documentation : https://python-poetry.org/docs/
