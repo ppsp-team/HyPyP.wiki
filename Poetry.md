@@ -66,6 +66,8 @@ poetry publish
 
 To update the doc on readthedocs, you must run with bash the script `update_docs_requirements.sh`.
 
+Note: to test doc generation ```python -m mkdocs build --clean --site-dir _build/html --config-file mkdocs.yml```
+
 ## Full documentation
 
 If you want to dive more on poetry usage, check the documentation : https://python-poetry.org/docs/
