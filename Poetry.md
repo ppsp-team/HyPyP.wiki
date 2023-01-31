@@ -29,7 +29,7 @@ poetry add your_lib_name
 If this is a dependency required only for documentation, test or development help (linter, formatter ...) type the following : 
 
 ```bash
-poetry add -D your_lib_name
+poetry add --group dev your_lib_name
 ```
 
 To remove a dependency, just type : 
