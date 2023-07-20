@@ -62,6 +62,8 @@ poetry build
 poetry publish
 ```
 
+Warning: it is now recommended to use API tokens. More info: ["How To Publish Python Packages to PyPI using Poetry"](https://www.digitalocean.com/community/tutorials/how-to-publish-python-packages-to-pypi-using-poetry-on-ubuntu-22-04)
+
 ## Update docs requirements
 
 To update the doc on readthedocs, you must run with bash the script `update_docs_requirements.sh`.
